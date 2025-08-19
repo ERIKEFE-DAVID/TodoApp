@@ -1,0 +1,13 @@
+:root {
+  background-color: #242424;
+
+}
+.scrollable {
+  max-height: 300px;    /* or any height you want */
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollable::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
